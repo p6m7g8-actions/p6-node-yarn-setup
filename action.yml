@@ -39,7 +39,7 @@ runs:
       uses: actions/cache/restore@v6.1.0
       with:
         path: node_modules
-        key: ${{ runner.os }}-node_modules-${{ hashFiles('pnpm-lock.yaml') }}
+        key: ${{ runner.os }}-node_modules-${{ hashFiles('yarn.lock') }}
 
     - name: Check Node
       shell: bash
@@ -68,4 +68,4 @@ runs:
       uses: actions/cache@v6.1.0
       with:
         path: node_modules
-        key: ${{ runner.os }}-node_modules-${{ hashFiles('pnpm-lock.yaml') }}
+        key: ${{ runner.os }}-node_modules-${{ hashFiles('yarn.lock') }}
