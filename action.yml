@@ -36,7 +36,7 @@ runs:
         fi
 
     - name: Restore NPM node_modules
-      uses: actions/cache/restore@v5.0.3
+      uses: actions/cache/restore@v6.1.0
       with:
         path: node_modules
         key: ${{ runner.os }}-node_modules-${{ hashFiles('pnpm-lock.yaml') }}
@@ -65,7 +65,7 @@ runs:
           yarn explain peer-requirements
         fi
     - name: Cache NPM dependencies
-      uses: actions/cache@v5.0.3
+      uses: actions/cache@v6.1.0
       with:
         path: node_modules
         key: ${{ runner.os }}-node_modules-${{ hashFiles('pnpm-lock.yaml') }}
