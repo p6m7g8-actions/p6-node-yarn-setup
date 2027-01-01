@@ -9,5 +9,5 @@ jobs:
     steps:
       - name: Checkout
         uses: p6m7g8-actions/gh-repo-checkout@main
-      - name: Run node-yarn-setup action
+      - name: Run p6-node-yarn-setup action
         uses: ./
