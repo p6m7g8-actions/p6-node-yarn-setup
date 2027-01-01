@@ -75,7 +75,7 @@ yarn -v && node -v && npm -v && corepack --version
 ### Validation
 To validate this action inside a consuming repository:
 ```yaml
-- uses: p6m7g8-actions/node-yarn-setup@main
+- uses: p6m7g8-actions/p6-node-yarn-setup@main
   with:
     node-version: "24.9.0"
 ```

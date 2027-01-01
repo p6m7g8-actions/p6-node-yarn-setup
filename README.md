@@ -1,6 +1,6 @@
-# p6m7g8-actions/node-yarn-setup
+# p6m7g8-actions/p6-node-yarn-setup
 
-- [p6m7g8-actions/node-yarn-setup](#p6m7g8-actionsnode-yarn-setup)
+- [p6m7g8-actions/p6-node-yarn-setup](#p6m7g8-actionsp6-node-yarn-setup)
   - [Usage](#usage)
 
 ## Usage
